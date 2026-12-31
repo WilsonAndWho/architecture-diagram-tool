@@ -4,7 +4,7 @@
 
 ## 在线使用
 
-[打开在线编辑器](https://wilsonandwho.github.io/architecture-diagram-tool/)
+[打开在线编辑器](https://wilsonandwho.github.io/architecture-diagram-editor/)
 
 用 Chrome 或 Edge 打开，选择一个本地文件夹，再新建或打开 XLSX 存档。要从示例开始，点「内置模板」，选择「演出票务平台 · 双机房微服务架构」。
 
